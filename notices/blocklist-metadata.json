@@ -1,0 +1,72 @@
+{
+  "fetchedAt": "2026-09-11T16:00:19.299Z",
+  "sources": [
+    {
+      "name": "StevenBlack porn-only hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts",
+      "project": "https://github.com/StevenBlack/hosts",
+      "license": "MIT and source-specific compatible licenses",
+      "parsedDomains": 76766,
+      "sha256": "dd24db9402e9c670e04bf3de7d53f1a87bb13245cf7877930adb89d16ff9ad78"
+    },
+    {
+      "name": "The Block List Project porn list",
+      "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/porn.txt",
+      "project": "https://github.com/blocklistproject/Lists",
+      "license": "The Unlicense / public domain dedication",
+      "parsedDomains": 953196,
+      "sha256": "425590c37e3ea624fdf646b14ba661f8b8f38391686adcf02b73f8b2d74b0db1"
+    },
+    {
+      "name": "HaGeZi NSFW domains",
+      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/nsfw-onlydomains.txt",
+      "project": "https://github.com/hagezi/dns-blocklists",
+      "license": "GPL-3.0 (review redistribution obligations before shipping)",
+      "parsedDomains": 74493,
+      "sha256": "7fe66a612d7fdcc8ca6fff56a1b04f14247bb163a49e265bf7b40a6a53da8e63"
+    },
+    {
+      "name": "HaGeZi DoH/VPN/TOR/Proxy Bypass domains",
+      "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass-onlydomains.txt",
+      "project": "https://github.com/hagezi/dns-blocklists",
+      "license": "GPL-3.0 (review redistribution obligations before shipping)",
+      "parsedDomains": 16294,
+      "sha256": "1646aa949702aa620dd95892c40fa7711d8214f8cd91a8b9600e3229bc9fedfa"
+    },
+    {
+      "name": "UT1 proxy and redirector domains",
+      "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/proxy/domains",
+      "project": "https://github.com/cbuijs/ut1",
+      "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
+      "parsedDomains": 109791,
+      "sha256": "57c3353d3548d6e66076dcf0701e06a5f068fbe524fc3ea42244d1fafbc01bac"
+    },
+    {
+      "name": "UT1 VPN domains",
+      "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/vpn/domains",
+      "project": "https://github.com/cbuijs/ut1",
+      "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
+      "parsedDomains": 6039,
+      "sha256": "7a9417d24b69ff6e231b41a9c44b69bf4e5f79a6a054b5d190c759720e2bfe7e"
+    },
+    {
+      "name": "UT1 residential proxy domains",
+      "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/residential-proxies/domains",
+      "project": "https://github.com/cbuijs/ut1",
+      "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
+      "parsedDomains": 120,
+      "sha256": "5f6f916063ad322642b469d011b4886a53c521add8e9686e554064f887266979"
+    },
+    {
+      "name": "SearXNG public instance registry",
+      "url": "https://raw.githubusercontent.com/searxng/searx-instances/master/searxinstances/instances.yml",
+      "project": "https://github.com/searxng/searx-instances",
+      "license": "Project LGPL-3.0; public instance data attribution retained",
+      "parsedDomains": 81,
+      "sha256": "4981fa0d91e84df8ae6f35de51840e33823f201b76e7e7698917e36f650a7b2e"
+    }
+  ],
+  "explicitAlwaysBlockDomains": 61,
+  "mergedDomains": 1086777,
+  "domainsSha256": "0c38082645c390d7a5bdd9e3d81cc25848d1e44905ce60dce2c7d11fe8d171a6"
+}

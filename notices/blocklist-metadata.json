@@ -1,13 +1,37 @@
 {
-  "fetchedAt": "2026-09-11T16:00:19.299Z",
+  "fetchedAt": "2026-12-17T17:24:30.813Z",
   "sources": [
+    {
+      "name": "LibRedirect social viewer instances",
+      "url": "https://raw.githubusercontent.com/libredirect/instances/main/data.json",
+      "project": "https://github.com/libredirect/instances",
+      "license": "GPL-3.0; upstream attribution retained",
+      "parsedDomains": 131,
+      "sha256": "36bc089a8a8d06bc2684f2643058acf179fb9ae235d039c76ba2355f0a8cc35c"
+    },
+    {
+      "name": "Redlib official public instances",
+      "url": "https://raw.githubusercontent.com/redlib-org/redlib-instances/main/instances.json",
+      "project": "https://github.com/redlib-org/redlib-instances",
+      "license": "Upstream public instance data attribution retained",
+      "parsedDomains": 10,
+      "sha256": "a513aac318b8d2331e69ebfe51d7b66a80f4b94df2a9ca247780f02af4e0eee2"
+    },
+    {
+      "name": "Nitter official and public instances",
+      "url": "https://raw.githubusercontent.com/wiki/zedeus/nitter/Instances.md",
+      "project": "https://github.com/zedeus/nitter/wiki/Instances",
+      "license": "Upstream public instance data attribution retained",
+      "parsedDomains": 8,
+      "sha256": "7521af618a4804245dc1835a2aa406106ddd32028387818ed69779719b6f029e"
+    },
     {
       "name": "StevenBlack porn-only hosts",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts",
       "project": "https://github.com/StevenBlack/hosts",
       "license": "MIT and source-specific compatible licenses",
-      "parsedDomains": 76766,
-      "sha256": "dd24db9402e9c670e04bf3de7d53f1a87bb13245cf7877930adb89d16ff9ad78"
+      "parsedDomains": 76838,
+      "sha256": "87111b33d4bb86f4d61914ad79436d46ddff52840db455aad1c16afe10a96fe7"
     },
     {
       "name": "The Block List Project porn list",
@@ -22,51 +46,115 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/nsfw-onlydomains.txt",
       "project": "https://github.com/hagezi/dns-blocklists",
       "license": "GPL-3.0 (review redistribution obligations before shipping)",
-      "parsedDomains": 74493,
-      "sha256": "7fe66a612d7fdcc8ca6fff56a1b04f14247bb163a49e265bf7b40a6a53da8e63"
+      "parsedDomains": 101424,
+      "sha256": "57743e639266d9bbd1b13418ac2125dd403b4ffe3a953559d31e555cc80e9357"
     },
     {
       "name": "HaGeZi DoH/VPN/TOR/Proxy Bypass domains",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/doh-vpn-proxy-bypass-onlydomains.txt",
       "project": "https://github.com/hagezi/dns-blocklists",
       "license": "GPL-3.0 (review redistribution obligations before shipping)",
-      "parsedDomains": 16294,
-      "sha256": "1646aa949702aa620dd95892c40fa7711d8214f8cd91a8b9600e3229bc9fedfa"
+      "parsedDomains": 15397,
+      "sha256": "aacd355016cfbadc34d931f75a2a73cffdfb9c73d629a96056e3a0a44f2fd11b"
     },
     {
       "name": "UT1 proxy and redirector domains",
       "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/proxy/domains",
       "project": "https://github.com/cbuijs/ut1",
       "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
-      "parsedDomains": 109791,
-      "sha256": "57c3353d3548d6e66076dcf0701e06a5f068fbe524fc3ea42244d1fafbc01bac"
+      "parsedDomains": 109790,
+      "sha256": "6fdbde6e31d885613ea0e44e5e4606797245c0194e79d0bc98a94c611e24397f"
     },
     {
       "name": "UT1 VPN domains",
       "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/vpn/domains",
       "project": "https://github.com/cbuijs/ut1",
       "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
-      "parsedDomains": 6039,
-      "sha256": "7a9417d24b69ff6e231b41a9c44b69bf4e5f79a6a054b5d190c759720e2bfe7e"
+      "parsedDomains": 6040,
+      "sha256": "ae864f43ae8ea0c4d8c12a300cd368aa428504d3beb5747160ecd0da51c5758b"
     },
     {
       "name": "UT1 residential proxy domains",
       "url": "https://raw.githubusercontent.com/cbuijs/ut1/master/residential-proxies/domains",
       "project": "https://github.com/cbuijs/ut1",
       "license": "CC BY-SA 4.0 (optimized mirror of Universite Toulouse Capitole categorization)",
-      "parsedDomains": 120,
-      "sha256": "5f6f916063ad322642b469d011b4886a53c521add8e9686e554064f887266979"
+      "parsedDomains": 124,
+      "sha256": "635aab17624f613fd192f5c1b20d1fe24e1d5bf14a2a8bfd671a212b43244df3"
     },
     {
       "name": "SearXNG public instance registry",
       "url": "https://raw.githubusercontent.com/searxng/searx-instances/master/searxinstances/instances.yml",
       "project": "https://github.com/searxng/searx-instances",
       "license": "Project LGPL-3.0; public instance data attribution retained",
-      "parsedDomains": 81,
-      "sha256": "4981fa0d91e84df8ae6f35de51840e33823f201b76e7e7698917e36f650a7b2e"
+      "parsedDomains": 80,
+      "sha256": "2eeeb26a4a49e565e64ae1a0311f69d4815d0914851276b21d0489b7f7a4afe1"
     }
   ],
-  "explicitAlwaysBlockDomains": 61,
-  "mergedDomains": 1086777,
-  "domainsSha256": "0c38082645c390d7a5bdd9e3d81cc25848d1e44905ce60dce2c7d11fe8d171a6"
+  "explicitAlwaysBlockDomains": 99,
+  "redditAndXViewerHosts": [
+    "arctic-shift.photon-reddit.com",
+    "eddrit.com",
+    "finchview.com",
+    "fixupx.com",
+    "fixvx.com",
+    "fxtwitter.com",
+    "ghostddit.aeddit.com",
+    "lurkbird.com",
+    "nitter.catsarch.com",
+    "nitter.click",
+    "nitter.femboy.delivery",
+    "nitter.kareem.one",
+    "nitter.mie.foundation",
+    "nitter.miningtcup.me",
+    "nitter.mizuki.st",
+    "nitter.net",
+    "nitter.netbub.com",
+    "nitter.poast.org",
+    "nitter.privacyredirect.com",
+    "nitter.r4fo.com",
+    "nitter.tiekoetter.com",
+    "nitter.tiekoetter.is",
+    "nitter.xitter.cc",
+    "nuku.trabun.org",
+    "permafind.com",
+    "pullpush.io",
+    "reddit.jeremyh.xyz",
+    "redditarchive.org",
+    "redditp.com",
+    "redlib.catsarch.com",
+    "redlib.cow.rip",
+    "redlib.hbubli.cc",
+    "redlib.nadeko.net",
+    "redlib.privadency.com",
+    "redlib.r4fo.com",
+    "redlib.reallyaweso.me",
+    "redlib.tiekoetter.com",
+    "redlib.utilibre.org",
+    "reveddit.com",
+    "shi.meowing.de",
+    "shitter.privacy2026.st",
+    "subredditviewer.com",
+    "teddit.net",
+    "threadout.app",
+    "threadreaderapp.com",
+    "twexapi.io",
+    "twiiit.com",
+    "twit.0r.cx",
+    "twitee.co",
+    "twitr.sh",
+    "twitterviewer.app",
+    "twittpr.com",
+    "twstalker.co.uk",
+    "twstalker.com",
+    "vxtwitter.com",
+    "xcancel.com",
+    "xcopy.uk",
+    "xfixup.com",
+    "xnologin.com",
+    "xviewer.to"
+  ],
+  "mergedDomains": 1149577,
+  "domainsSha256": "21bedce79246476262254f0e3d27b5b228e6b0d1b582595391a5dae62d5b038d",
+  "sharedDomainsSha256": "cfb484a57c49cd4a5604b65139c658e54badde3a9685b44f4fbf7507d34d19aa",
+  "retainedFromWindowsAlpha2": 140
 }
